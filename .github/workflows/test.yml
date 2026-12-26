@@ -7,4 +7,4 @@ permissions:
   contents: read
 jobs:
   tap-check:
-    uses: releaseway/homebrew-actions/.github/workflows/tap-check.yml@4ae725a5d94aa0eab7dc8a913011c4231fd38349 # v0.6.1
+    uses: releaseway/homebrew-actions/.github/workflows/tap-check.yml@f9e9f634da419d5182560689c338367580091ff0 # v0.7.1
